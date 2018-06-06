@@ -1,5 +1,3 @@
-# Aru's Dice Notation
-
 ## Syntax
 
 ### Numbers
